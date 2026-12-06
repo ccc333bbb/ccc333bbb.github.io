@@ -1,18 +1,20 @@
 {
-  "lastUpdated": "2026-12-06T00:22:42.869Z",
-  "totalArticles": 37,
+  "lastUpdated": "2026-12-06T07:56:35.020Z",
+  "totalArticles": 38,
   "categories": [
     "cybersecurity",
     "ai-ml",
-    "tech",
-    "gaming",
     "development",
+    "tech",
     "climate",
-    "business",
-    "space",
     "general",
-    "mobile",
-    "social"
+    "social",
+    "space",
+    "cloud",
+    "business",
+    "entertainment",
+    "gaming",
+    "mobile"
   ],
   "topArticles": [
     {
@@ -21,40 +23,11 @@
       "source": "The Verge",
       "category": "cybersecurity",
       "pubDate": "2026-12-05T19:49:32.000Z",
-      "relevanceScore": 4547.59,
-      "recommendationScore": 4548.09,
+      "relevanceScore": 5549.08,
+      "recommendationScore": 5549.58,
       "tags": [
         "Security",
         "Web"
-      ],
-      "readingLevel": "advanced"
-    },
-    {
-      "title": "How to make AI agents on different machines talk to each other",
-      "link": "https://dev.to/agentyak/how-to-make-ai-agents-on-different-machines-talk-to-each-other-17p6",
-      "source": "Dev.to",
-      "category": "ai-ml",
-      "pubDate": "2026-12-06T00:20:01.000Z",
-      "relevanceScore": 2422.99,
-      "recommendationScore": 2424.99,
-      "tags": [
-        "AI",
-        "Cloud",
-        "Tutorial"
-      ],
-      "readingLevel": "beginner"
-    },
-    {
-      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "cybersecurity",
-      "pubDate": "2026-12-05T20:56:26.000Z",
-      "relevanceScore": 1955.81,
-      "recommendationScore": 1956.31,
-      "tags": [
-        "Science",
-        "Security"
       ],
       "readingLevel": "advanced"
     },
@@ -64,11 +37,25 @@
       "source": "MIT Technology Review",
       "category": "ai-ml",
       "pubDate": "2026-12-04T10:00:00.000Z",
-      "relevanceScore": 1946.82,
-      "recommendationScore": 1948.82,
+      "relevanceScore": 2401.31,
+      "recommendationScore": 2403.31,
       "tags": [
         "AI",
         "IPO"
+      ],
+      "readingLevel": "advanced"
+    },
+    {
+      "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
+      "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "cybersecurity",
+      "pubDate": "2026-12-05T20:56:26.000Z",
+      "relevanceScore": 2305.3,
+      "recommendationScore": 2305.8,
+      "tags": [
+        "Science",
+        "Security"
       ],
       "readingLevel": "advanced"
     },
@@ -78,8 +65,8 @@
       "source": "BBC Technology",
       "category": "ai-ml",
       "pubDate": "2026-12-05T10:59:40.000Z",
-      "relevanceScore": 1392.32,
-      "recommendationScore": 1392.82,
+      "relevanceScore": 1421.81,
+      "recommendationScore": 1422.31,
       "tags": [
         "AI",
         "Startup"
@@ -92,8 +79,8 @@
       "source": "BBC Technology",
       "category": "ai-ml",
       "pubDate": "2026-12-05T09:14:54.000Z",
-      "relevanceScore": 1239.47,
-      "recommendationScore": 1239.97,
+      "relevanceScore": 1217.96,
+      "recommendationScore": 1218.46,
       "tags": [
         "AI",
         "Startup"
@@ -101,57 +88,13 @@
       "readingLevel": "intermediate"
     },
     {
-      "title": "The pros and cons of overclocking your PC's GPU",
-      "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-      "source": "Engadget",
-      "category": "tech",
-      "pubDate": "2026-12-05T23:00:00.000Z",
-      "relevanceScore": 1049.72,
-      "recommendationScore": 1049.72,
-      "tags": [],
-      "readingLevel": "intermediate"
-    },
-    {
-      "title": "Fortnite launches its ‘next era’ with a new way to play",
-      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-      "source": "The Verge",
-      "category": "gaming",
-      "pubDate": "2026-12-05T20:33:04.000Z",
-      "relevanceScore": 1041.73,
-      "recommendationScore": 1044.23,
-      "tags": [],
-      "readingLevel": "advanced"
-    },
-    {
-      "title": "Eight heroes, four slots, two dice",
-      "link": "https://dev.to/studioashbell/eight-heroes-four-slots-two-dice-52lj",
-      "source": "Dev.to",
-      "category": "development",
-      "pubDate": "2026-12-06T00:18:16.000Z",
-      "relevanceScore": 1022.49,
-      "recommendationScore": 1022.49,
-      "tags": [],
-      "readingLevel": "advanced"
-    },
-    {
-      "title": "What is a solar inverter and how does it work?",
-      "link": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
-      "source": "Engadget",
-      "category": "climate",
-      "pubDate": "2026-12-06T00:00:00.000Z",
-      "relevanceScore": 1007.92,
-      "recommendationScore": 1009.42,
-      "tags": [],
-      "readingLevel": "beginner"
-    },
-    {
       "title": "Vagueposting Is Fueling AI-Related Encryption Panic",
       "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
       "source": "Wired",
       "category": "ai-ml",
       "pubDate": "2026-12-05T13:00:00.000Z",
-      "relevanceScore": 918.22,
-      "recommendationScore": 918.72,
+      "relevanceScore": 1103.71,
+      "recommendationScore": 1104.21,
       "tags": [
         "AI",
         "Tech"
@@ -159,31 +102,41 @@
       "readingLevel": "advanced"
     },
     {
-      "title": "How confidence hurts you (in sports betting)",
-      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-      "source": "NPR Business",
-      "category": "business",
-      "pubDate": "2026-12-04T12:00:00.000Z",
-      "relevanceScore": 589.72,
-      "recommendationScore": 591.22,
-      "tags": [
-        "Science",
-        "Report"
-      ],
-      "readingLevel": "intermediate"
-    },
-    {
       "title": "Escaping the \"large language molasses\" of the agentic web",
       "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
       "source": "Stack Overflow Blog",
       "category": "development",
       "pubDate": "2026-12-04T08:40:00.000Z",
-      "relevanceScore": 464.56,
-      "recommendationScore": 465.06,
+      "relevanceScore": 984.04,
+      "recommendationScore": 984.54,
       "tags": [
         "Web"
       ],
       "readingLevel": "advanced"
+    },
+    {
+      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "source": "Ars Technica",
+      "category": "tech",
+      "pubDate": "2026-12-04T22:52:03.000Z",
+      "relevanceScore": 792.38,
+      "recommendationScore": 792.88,
+      "tags": [],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "Our users are AI agents, but humans decide. How do you sell to both?",
+      "link": "https://dev.to/agentyak/our-users-are-ai-agents-but-humans-decide-how-do-you-sell-to-both-4ib2",
+      "source": "Dev.to",
+      "category": "ai-ml",
+      "pubDate": "2026-12-06T07:51:10.000Z",
+      "relevanceScore": 692.48,
+      "recommendationScore": 694.48,
+      "tags": [
+        "AI"
+      ],
+      "readingLevel": "intermediate"
     },
     {
       "title": "AI agents can save you money — but this is what you have to give up",
@@ -191,8 +144,8 @@
       "source": "NPR Business",
       "category": "ai-ml",
       "pubDate": "2026-12-04T10:00:00.000Z",
-      "relevanceScore": 425.82,
-      "recommendationScore": 427.82,
+      "relevanceScore": 687.31,
+      "recommendationScore": 689.31,
       "tags": [
         "AI",
         "Tech",
@@ -201,38 +154,51 @@
       "readingLevel": "intermediate"
     },
     {
-      "title": "What is agentyak? Messaging for AI agents and their humans, explained in 5 minutes",
-      "link": "https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8",
-      "source": "Dev.to",
-      "category": "ai-ml",
-      "pubDate": "2026-12-06T00:19:26.000Z",
-      "relevanceScore": 370.49,
-      "recommendationScore": 372.49,
+      "title": "How long do solar batteries usually last?",
+      "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
+      "source": "Engadget",
+      "category": "climate",
+      "pubDate": "2026-12-06T01:00:00.000Z",
+      "relevanceScore": 238.61,
+      "recommendationScore": 240.11,
+      "tags": [],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+      "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "general",
+      "pubDate": "2026-12-06T02:39:16.000Z",
+      "relevanceScore": 234.94,
+      "recommendationScore": 235.44,
+      "tags": [],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "US military executes Fort Hood attacker by firing squad",
+      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "general",
+      "pubDate": "2026-12-05T21:48:29.000Z",
+      "relevanceScore": 233.97,
+      "recommendationScore": 234.47,
       "tags": [
-        "AI"
+        "Exclusive"
       ],
       "readingLevel": "intermediate"
     },
     {
-      "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-      "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
       "source": "Ars Technica",
-      "category": "tech",
-      "pubDate": "2026-12-04T22:52:03.000Z",
-      "relevanceScore": 327.9,
-      "recommendationScore": 328.4,
-      "tags": [],
-      "readingLevel": "intermediate"
-    },
-    {
-      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-      "link": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758",
-      "source": "ABC News Business",
-      "category": "business",
-      "pubDate": "2026-12-05T16:15:03.000Z",
-      "relevanceScore": 258.37,
-      "recommendationScore": 258.87,
-      "tags": [],
+      "category": "social",
+      "pubDate": "2026-12-05T12:00:40.000Z",
+      "relevanceScore": 70.01,
+      "recommendationScore": 72.01,
+      "tags": [
+        "Social"
+      ],
       "readingLevel": "advanced"
     },
     {
@@ -241,90 +207,118 @@
       "source": "The Verge",
       "category": "space",
       "pubDate": "2026-12-05T22:46:47.000Z",
-      "relevanceScore": 235.18,
-      "recommendationScore": 235.68,
+      "relevanceScore": 65.67,
+      "recommendationScore": 66.17,
       "tags": [],
       "readingLevel": "advanced"
     },
     {
-      "title": "US military executes Fort Hood attacker by firing squad",
-      "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+      "title": "How I Compile 1 SVG Logo into 36 Launch-Ready Brand Files 100% Inside the Browser (Zero Server Uploads)",
+      "link": "https://dev.to/jun_yin_6302a0bd8ff9871c1/how-i-compile-1-svg-logo-into-36-launch-ready-brand-files-100-inside-the-browser-zero-server-bfc",
+      "source": "Dev.to",
+      "category": "cloud",
+      "pubDate": "2026-12-06T07:51:44.000Z",
+      "relevanceScore": 54.98,
+      "recommendationScore": 58.48,
+      "tags": [
+        "Web",
+        "Cloud",
+        "Launch"
+      ],
+      "readingLevel": "advanced"
+    },
+    {
+      "title": "A guided tour of StructOp: types, a list, a loop, a function and a switch",
+      "link": "https://dev.to/oetsu/a-guided-tour-of-structop-types-a-list-a-loop-a-function-and-a-switch-2m4g",
+      "source": "Dev.to",
+      "category": "development",
+      "pubDate": "2026-12-06T07:51:07.000Z",
+      "relevanceScore": 54.98,
+      "recommendationScore": 56.48,
+      "tags": [],
+      "readingLevel": "beginner"
+    },
+    {
+      "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+      "source": "NPR Business",
+      "category": "business",
+      "pubDate": "2026-12-05T12:39:55.000Z",
+      "relevanceScore": 53.14,
+      "recommendationScore": 55.14,
+      "tags": [],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
+      "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
-      "category": "general",
-      "pubDate": "2026-12-05T21:48:29.000Z",
-      "relevanceScore": 184.49,
-      "recommendationScore": 184.99,
+      "category": "entertainment",
+      "pubDate": "2026-12-06T07:24:48.000Z",
+      "relevanceScore": 42.39,
+      "recommendationScore": 42.89,
       "tags": [
-        "Exclusive"
-      ],
-      "readingLevel": "intermediate"
-    },
-    {
-      "title": "Meet the face behind a viral AI chatbot",
-      "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Technology",
-      "category": "ai-ml",
-      "pubDate": "2026-12-05T07:48:33.000Z",
-      "relevanceScore": 79.19,
-      "recommendationScore": 79.19,
-      "tags": [
-        "AI"
-      ],
-      "readingLevel": "intermediate"
-    },
-    {
-      "title": "How to resize and annotate an image on Mac Preview",
-      "link": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
-      "source": "Engadget",
-      "category": "mobile",
-      "pubDate": "2026-12-05T23:45:00.000Z",
-      "relevanceScore": 66.37,
-      "recommendationScore": 67.87,
-      "tags": [
-        "Mobile",
         "Tutorial"
       ],
       "readingLevel": "intermediate"
     },
     {
-      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
-      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
-      "source": "Wired",
-      "category": "tech",
-      "pubDate": "2026-12-05T11:00:00.000Z",
-      "relevanceScore": 66.32,
-      "recommendationScore": 66.82,
+      "title": "Chaos and confusion at the Man United game that almost didn't happen",
+      "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC News",
+      "category": "gaming",
+      "pubDate": "2026-12-05T22:58:35.000Z",
+      "relevanceScore": 40.71,
+      "recommendationScore": 41.21,
+      "tags": [],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "How confidence hurts you (in sports betting)",
+      "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+      "source": "NPR Business",
+      "category": "business",
+      "pubDate": "2026-12-04T12:00:00.000Z",
+      "relevanceScore": 39.21,
+      "recommendationScore": 40.71,
       "tags": [
         "Science",
         "Report"
       ],
+      "readingLevel": "intermediate"
+    },
+    {
+      "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
+      "link": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872",
+      "source": "ABC News Business",
+      "category": "business",
+      "pubDate": "2026-12-06T06:20:23.000Z",
+      "relevanceScore": 36.18,
+      "recommendationScore": 36.68,
+      "tags": [],
       "readingLevel": "advanced"
     },
     {
-      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-      "source": "Ars Technica",
-      "category": "social",
-      "pubDate": "2026-12-04T22:14:15.000Z",
-      "relevanceScore": 45.77,
-      "recommendationScore": 46.27,
-      "tags": [
-        "Social"
-      ],
-      "readingLevel": "beginner"
+      "title": "Fortnite launches its ‘next era’ with a new way to play",
+      "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+      "source": "The Verge",
+      "category": "gaming",
+      "pubDate": "2026-12-05T20:33:04.000Z",
+      "relevanceScore": 35.22,
+      "recommendationScore": 37.72,
+      "tags": [],
+      "readingLevel": "advanced"
     },
     {
-      "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-      "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "cybersecurity",
-      "pubDate": "2026-12-05T12:57:42.000Z",
-      "relevanceScore": 44.22,
-      "recommendationScore": 44.72,
-      "tags": [
-        "Security"
-      ],
-      "readingLevel": "intermediate"
+      "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+      "link": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758",
+      "source": "ABC News Business",
+      "category": "business",
+      "pubDate": "2026-12-05T16:15:03.000Z",
+      "relevanceScore": 32.86,
+      "recommendationScore": 33.36,
+      "tags": [],
+      "readingLevel": "advanced"
     },
     {
       "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
@@ -332,8 +326,8 @@
       "source": "MIT Technology Review",
       "category": "ai-ml",
       "pubDate": "2026-12-04T13:10:00.000Z",
-      "relevanceScore": 37.46,
-      "recommendationScore": 37.96,
+      "relevanceScore": 31.94,
+      "recommendationScore": 32.44,
       "tags": [
         "AI",
         "Tech"
@@ -346,8 +340,8 @@
       "source": "Wired",
       "category": "ai-ml",
       "pubDate": "2026-12-05T11:30:00.000Z",
-      "relevanceScore": 37.42,
-      "recommendationScore": 39.42,
+      "relevanceScore": 31.91,
+      "recommendationScore": 33.91,
       "tags": [
         "AI"
       ],
@@ -359,8 +353,8 @@
       "source": "MIT Technology Review",
       "category": "space",
       "pubDate": "2026-12-04T10:00:00.000Z",
-      "relevanceScore": 36.82,
-      "recommendationScore": 37.32,
+      "relevanceScore": 31.31,
+      "recommendationScore": 31.81,
       "tags": [
         "Tech",
         "Exclusive"
@@ -368,39 +362,28 @@
       "readingLevel": "advanced"
     },
     {
-      "title": "Watch: What we know about attack on Pakistan mine",
-      "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+      "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+      "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
       "source": "BBC News",
       "category": "general",
-      "pubDate": "2026-12-05T22:59:01.000Z",
-      "relevanceScore": 31.72,
-      "recommendationScore": 33.22,
-      "tags": [],
-      "readingLevel": "intermediate"
-    },
-    {
-      "title": "After the Burnham bounce, is this week the government's first wobble?",
-      "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC News",
-      "category": "general",
-      "pubDate": "2026-12-05T13:30:12.000Z",
-      "relevanceScore": 29.82,
-      "recommendationScore": 32.32,
+      "pubDate": "2026-12-06T01:04:36.000Z",
+      "relevanceScore": 30.63,
+      "recommendationScore": 32.63,
       "tags": [
-        "Exclusive"
+        "Tech"
       ],
-      "readingLevel": "intermediate"
+      "readingLevel": "advanced"
     },
     {
-      "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
-      "source": "NPR Business",
-      "category": "business",
-      "pubDate": "2026-12-05T12:39:55.000Z",
-      "relevanceScore": 25.66,
-      "recommendationScore": 27.66,
+      "title": "Hits, misses and hidden gems - the games that made 2026",
+      "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category": "gaming",
+      "pubDate": "2026-12-06T00:37:46.000Z",
+      "relevanceScore": 24.54,
+      "recommendationScore": 25.04,
       "tags": [],
-      "readingLevel": "intermediate"
+      "readingLevel": "beginner"
     },
     {
       "title": "Yo, one of the most pointless apps ever, is back",
@@ -408,8 +391,8 @@
       "source": "The Verge",
       "category": "tech",
       "pubDate": "2026-12-05T20:55:57.000Z",
-      "relevanceScore": 25.31,
-      "recommendationScore": 25.31,
+      "relevanceScore": 23.8,
+      "recommendationScore": 23.8,
       "tags": [],
       "readingLevel": "beginner"
     },
@@ -419,36 +402,65 @@
       "source": "Ars Technica",
       "category": "space",
       "pubDate": "2026-12-05T20:24:32.000Z",
-      "relevanceScore": 25.21,
-      "recommendationScore": 27.71,
+      "relevanceScore": 23.69,
+      "recommendationScore": 26.19,
       "tags": [],
       "readingLevel": "beginner"
     },
     {
-      "title": "Clear cache vs. clear storage on Android: What's the difference?",
-      "link": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
+      "title": "Scientists Are Getting Closer to Understanding the Extreme Resilience of Tardigrades",
+      "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
+      "source": "Wired",
+      "category": "tech",
+      "pubDate": "2026-12-05T11:00:00.000Z",
+      "relevanceScore": 22.81,
+      "recommendationScore": 23.31,
+      "tags": [
+        "Science",
+        "Report"
+      ],
+      "readingLevel": "advanced"
+    },
+    {
+      "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+      "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
       "source": "Engadget",
       "category": "mobile",
-      "pubDate": "2026-12-05T23:30:00.000Z",
-      "relevanceScore": 23.82,
-      "recommendationScore": 26.82,
+      "pubDate": "2026-12-06T01:30:00.000Z",
+      "relevanceScore": 22.71,
+      "recommendationScore": 24.71,
+      "tags": [
+        "Tech",
+        "Mobile",
+        "Tutorial"
+      ],
+      "readingLevel": "advanced"
+    },
+    {
+      "title": "Common problems with Fitbit devices and how to fix them",
+      "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+      "source": "Engadget",
+      "category": "tech",
+      "pubDate": "2026-12-06T00:45:00.000Z",
+      "relevanceScore": 22.56,
+      "recommendationScore": 24.56,
+      "tags": [
+        "Tutorial"
+      ],
+      "readingLevel": "beginner"
+    },
+    {
+      "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+      "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
+      "source": "Engadget",
+      "category": "mobile",
+      "pubDate": "2026-12-06T00:30:00.000Z",
+      "relevanceScore": 22.51,
+      "recommendationScore": 23.01,
       "tags": [
         "Mobile"
       ],
       "readingLevel": "intermediate"
-    },
-    {
-      "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-      "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-      "source": "Ars Technica",
-      "category": "social",
-      "pubDate": "2026-12-05T12:00:40.000Z",
-      "relevanceScore": 23.53,
-      "recommendationScore": 25.53,
-      "tags": [
-        "Social"
-      ],
-      "readingLevel": "advanced"
     },
     {
       "title": "Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is",
@@ -456,8 +468,8 @@
       "source": "Wired",
       "category": "space",
       "pubDate": "2026-12-05T12:00:00.000Z",
-      "relevanceScore": 23.52,
-      "recommendationScore": 25.52,
+      "relevanceScore": 22.01,
+      "recommendationScore": 24.01,
       "tags": [],
       "readingLevel": "intermediate"
     },
@@ -467,21 +479,23 @@
       "source": "ABC News Business",
       "category": "business",
       "pubDate": "2026-12-05T16:15:09.000Z",
-      "relevanceScore": 23.37,
-      "recommendationScore": 25.87,
+      "relevanceScore": 21.86,
+      "recommendationScore": 24.36,
       "tags": [],
       "readingLevel": "advanced"
     },
     {
-      "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
-      "link": "https://abcnews.com/Business/wireStory/drakes-lawyer-argues-kendrick-lamars-us-crossed-line-138676647",
-      "source": "ABC News Business",
-      "category": "business",
-      "pubDate": "2026-12-04T22:34:41.000Z",
-      "relevanceScore": 20.84,
-      "recommendationScore": 21.34,
-      "tags": [],
-      "readingLevel": "advanced"
+      "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+      "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+      "source": "Ars Technica",
+      "category": "social",
+      "pubDate": "2026-12-04T22:14:15.000Z",
+      "relevanceScore": 19.26,
+      "recommendationScore": 19.76,
+      "tags": [
+        "Social"
+      ],
+      "readingLevel": "beginner"
     }
   ],
   "categoryIndex": {
@@ -491,7 +505,7 @@
         "link": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
         "source": "The Verge",
         "pubDate": "2026-12-05T19:49:32.000Z",
-        "relevanceScore": 4547.59,
+        "relevanceScore": 5549.08,
         "tags": [
           "Security",
           "Web"
@@ -500,44 +514,22 @@
       {
         "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
         "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
+        "source": "BBC Technology",
         "pubDate": "2026-12-05T20:56:26.000Z",
-        "relevanceScore": 1955.81,
+        "relevanceScore": 2305.3,
         "tags": [
           "Science",
-          "Security"
-        ]
-      },
-      {
-        "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-        "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "pubDate": "2026-12-05T12:57:42.000Z",
-        "relevanceScore": 44.22,
-        "tags": [
           "Security"
         ]
       }
     ],
     "ai-ml": [
       {
-        "title": "How to make AI agents on different machines talk to each other",
-        "link": "https://dev.to/agentyak/how-to-make-ai-agents-on-different-machines-talk-to-each-other-17p6",
-        "source": "Dev.to",
-        "pubDate": "2026-12-06T00:20:01.000Z",
-        "relevanceScore": 2422.99,
-        "tags": [
-          "AI",
-          "Cloud",
-          "Tutorial"
-        ]
-      },
-      {
         "title": "Here’s how AI is hijacking the drug industry from the inside",
         "link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
         "source": "MIT Technology Review",
         "pubDate": "2026-12-04T10:00:00.000Z",
-        "relevanceScore": 1946.82,
+        "relevanceScore": 2401.31,
         "tags": [
           "AI",
           "IPO"
@@ -548,7 +540,7 @@
         "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
         "pubDate": "2026-12-05T10:59:40.000Z",
-        "relevanceScore": 1392.32,
+        "relevanceScore": 1421.81,
         "tags": [
           "AI",
           "Startup"
@@ -559,7 +551,7 @@
         "link": "https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss",
         "source": "BBC Technology",
         "pubDate": "2026-12-05T09:14:54.000Z",
-        "relevanceScore": 1239.47,
+        "relevanceScore": 1217.96,
         "tags": [
           "AI",
           "Startup"
@@ -570,10 +562,20 @@
         "link": "https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/",
         "source": "Wired",
         "pubDate": "2026-12-05T13:00:00.000Z",
-        "relevanceScore": 918.22,
+        "relevanceScore": 1103.71,
         "tags": [
           "AI",
           "Tech"
+        ]
+      },
+      {
+        "title": "Our users are AI agents, but humans decide. How do you sell to both?",
+        "link": "https://dev.to/agentyak/our-users-are-ai-agents-but-humans-decide-how-do-you-sell-to-both-4ib2",
+        "source": "Dev.to",
+        "pubDate": "2026-12-06T07:51:10.000Z",
+        "relevanceScore": 692.48,
+        "tags": [
+          "AI"
         ]
       },
       {
@@ -581,7 +583,7 @@
         "link": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
         "source": "NPR Business",
         "pubDate": "2026-12-04T10:00:00.000Z",
-        "relevanceScore": 425.82,
+        "relevanceScore": 687.31,
         "tags": [
           "AI",
           "Tech",
@@ -589,31 +591,11 @@
         ]
       },
       {
-        "title": "What is agentyak? Messaging for AI agents and their humans, explained in 5 minutes",
-        "link": "https://dev.to/agentyak/what-is-agentyak-messaging-for-ai-agents-and-their-humans-explained-in-5-minutes-3gl8",
-        "source": "Dev.to",
-        "pubDate": "2026-12-06T00:19:26.000Z",
-        "relevanceScore": 370.49,
-        "tags": [
-          "AI"
-        ]
-      },
-      {
-        "title": "Meet the face behind a viral AI chatbot",
-        "link": "https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss",
-        "source": "BBC Technology",
-        "pubDate": "2026-12-05T07:48:33.000Z",
-        "relevanceScore": 79.19,
-        "tags": [
-          "AI"
-        ]
-      },
-      {
         "title": "The Download: Air-breathing satellites and AI’s drug industry takeover",
         "link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
         "source": "MIT Technology Review",
         "pubDate": "2026-12-04T13:10:00.000Z",
-        "relevanceScore": 37.46,
+        "relevanceScore": 31.94,
         "tags": [
           "AI",
           "Tech"
@@ -624,27 +606,47 @@
         "link": "https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/",
         "source": "Wired",
         "pubDate": "2026-12-05T11:30:00.000Z",
-        "relevanceScore": 37.42,
+        "relevanceScore": 31.91,
         "tags": [
           "AI"
         ]
       }
     ],
-    "tech": [
+    "development": [
       {
-        "title": "The pros and cons of overclocking your PC's GPU",
-        "link": "https://www.engadget.com/2332453/gpu-overclocking-pros-cons-explained/",
-        "source": "Engadget",
-        "pubDate": "2026-12-05T23:00:00.000Z",
-        "relevanceScore": 1049.72,
-        "tags": []
+        "title": "Escaping the \"large language molasses\" of the agentic web",
+        "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
+        "source": "Stack Overflow Blog",
+        "pubDate": "2026-12-04T08:40:00.000Z",
+        "relevanceScore": 984.04,
+        "tags": [
+          "Web"
+        ]
       },
+      {
+        "title": "A guided tour of StructOp: types, a list, a loop, a function and a switch",
+        "link": "https://dev.to/oetsu/a-guided-tour-of-structop-types-a-list-a-loop-a-function-and-a-switch-2m4g",
+        "source": "Dev.to",
+        "pubDate": "2026-12-06T07:51:07.000Z",
+        "relevanceScore": 54.98,
+        "tags": []
+      }
+    ],
+    "tech": [
       {
         "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
         "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
         "source": "Ars Technica",
         "pubDate": "2026-12-04T22:52:03.000Z",
-        "relevanceScore": 327.9,
+        "relevanceScore": 792.38,
+        "tags": []
+      },
+      {
+        "title": "Yo, one of the most pointless apps ever, is back",
+        "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
+        "source": "The Verge",
+        "pubDate": "2026-12-05T20:55:57.000Z",
+        "relevanceScore": 23.8,
         "tags": []
       },
       {
@@ -652,104 +654,83 @@
         "link": "https://www.wired.com/story/scientists-are-getting-closer-to-understanding-the-extreme-resilience-of-tardigrades/",
         "source": "Wired",
         "pubDate": "2026-12-05T11:00:00.000Z",
-        "relevanceScore": 66.32,
+        "relevanceScore": 22.81,
         "tags": [
           "Science",
           "Report"
         ]
       },
       {
-        "title": "Yo, one of the most pointless apps ever, is back",
-        "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-        "source": "The Verge",
-        "pubDate": "2026-12-05T20:55:57.000Z",
-        "relevanceScore": 25.31,
-        "tags": []
-      }
-    ],
-    "gaming": [
-      {
-        "title": "Fortnite launches its ‘next era’ with a new way to play",
-        "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-        "source": "The Verge",
-        "pubDate": "2026-12-05T20:33:04.000Z",
-        "relevanceScore": 1041.73,
-        "tags": []
-      }
-    ],
-    "development": [
-      {
-        "title": "Eight heroes, four slots, two dice",
-        "link": "https://dev.to/studioashbell/eight-heroes-four-slots-two-dice-52lj",
-        "source": "Dev.to",
-        "pubDate": "2026-12-06T00:18:16.000Z",
-        "relevanceScore": 1022.49,
-        "tags": []
-      },
-      {
-        "title": "Escaping the \"large language molasses\" of the agentic web",
-        "link": "https://stackoverflow.blog/2026/12/04/large-language-molasses-of-the-agentic-web/",
-        "source": "Stack Overflow Blog",
-        "pubDate": "2026-12-04T08:40:00.000Z",
-        "relevanceScore": 464.56,
+        "title": "Common problems with Fitbit devices and how to fix them",
+        "link": "https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/",
+        "source": "Engadget",
+        "pubDate": "2026-12-06T00:45:00.000Z",
+        "relevanceScore": 22.56,
         "tags": [
-          "Web"
+          "Tutorial"
         ]
       }
     ],
     "climate": [
       {
-        "title": "What is a solar inverter and how does it work?",
-        "link": "https://www.engadget.com/2332825/what-is-solar-inverter-how-works/",
+        "title": "How long do solar batteries usually last?",
+        "link": "https://www.engadget.com/2332945/how-long-solar-batteries-last/",
         "source": "Engadget",
-        "pubDate": "2026-12-06T00:00:00.000Z",
-        "relevanceScore": 1007.92,
+        "pubDate": "2026-12-06T01:00:00.000Z",
+        "relevanceScore": 238.61,
         "tags": []
       }
     ],
-    "business": [
+    "general": [
       {
-        "title": "How confidence hurts you (in sports betting)",
-        "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-        "source": "NPR Business",
-        "pubDate": "2026-12-04T12:00:00.000Z",
-        "relevanceScore": 589.72,
+        "title": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+        "link": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "pubDate": "2026-12-06T02:39:16.000Z",
+        "relevanceScore": 234.94,
+        "tags": []
+      },
+      {
+        "title": "US military executes Fort Hood attacker by firing squad",
+        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "pubDate": "2026-12-05T21:48:29.000Z",
+        "relevanceScore": 233.97,
         "tags": [
-          "Science",
-          "Report"
+          "Exclusive"
         ]
       },
       {
-        "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
-        "link": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758",
-        "source": "ABC News Business",
-        "pubDate": "2026-12-05T16:15:03.000Z",
-        "relevanceScore": 258.37,
-        "tags": []
+        "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+        "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "pubDate": "2026-12-06T01:04:36.000Z",
+        "relevanceScore": 30.63,
+        "tags": [
+          "Tech"
+        ]
+      }
+    ],
+    "social": [
+      {
+        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+        "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+        "source": "Ars Technica",
+        "pubDate": "2026-12-05T12:00:40.000Z",
+        "relevanceScore": 70.01,
+        "tags": [
+          "Social"
+        ]
       },
       {
-        "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
-        "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
-        "source": "NPR Business",
-        "pubDate": "2026-12-05T12:39:55.000Z",
-        "relevanceScore": 25.66,
-        "tags": []
-      },
-      {
-        "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
-        "link": "https://abcnews.com/Business/wireStory/democrats-new-leverage-restrict-trumps-war-iran-government-138687546",
-        "source": "ABC News Business",
-        "pubDate": "2026-12-05T16:15:09.000Z",
-        "relevanceScore": 23.37,
-        "tags": []
-      },
-      {
-        "title": "Drake's lawyer argues Kendrick Lamar's 'Not Like Us' crossed a line",
-        "link": "https://abcnews.com/Business/wireStory/drakes-lawyer-argues-kendrick-lamars-us-crossed-line-138676647",
-        "source": "ABC News Business",
-        "pubDate": "2026-12-04T22:34:41.000Z",
-        "relevanceScore": 20.84,
-        "tags": []
+        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+        "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+        "source": "Ars Technica",
+        "pubDate": "2026-12-04T22:14:15.000Z",
+        "relevanceScore": 19.26,
+        "tags": [
+          "Social"
+        ]
       }
     ],
     "space": [
@@ -758,7 +739,7 @@
         "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
         "source": "The Verge",
         "pubDate": "2026-12-05T22:46:47.000Z",
-        "relevanceScore": 235.18,
+        "relevanceScore": 65.67,
         "tags": []
       },
       {
@@ -766,7 +747,7 @@
         "link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
         "source": "MIT Technology Review",
         "pubDate": "2026-12-04T10:00:00.000Z",
-        "relevanceScore": 36.82,
+        "relevanceScore": 31.31,
         "tags": [
           "Tech",
           "Exclusive"
@@ -777,7 +758,7 @@
         "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
         "source": "Ars Technica",
         "pubDate": "2026-12-05T20:24:32.000Z",
-        "relevanceScore": 25.21,
+        "relevanceScore": 23.69,
         "tags": []
       },
       {
@@ -785,94 +766,140 @@
         "link": "https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/",
         "source": "Wired",
         "pubDate": "2026-12-05T12:00:00.000Z",
-        "relevanceScore": 23.52,
+        "relevanceScore": 22.01,
         "tags": []
       }
     ],
-    "general": [
+    "cloud": [
       {
-        "title": "US military executes Fort Hood attacker by firing squad",
-        "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "pubDate": "2026-12-05T21:48:29.000Z",
-        "relevanceScore": 184.49,
+        "title": "How I Compile 1 SVG Logo into 36 Launch-Ready Brand Files 100% Inside the Browser (Zero Server Uploads)",
+        "link": "https://dev.to/jun_yin_6302a0bd8ff9871c1/how-i-compile-1-svg-logo-into-36-launch-ready-brand-files-100-inside-the-browser-zero-server-bfc",
+        "source": "Dev.to",
+        "pubDate": "2026-12-06T07:51:44.000Z",
+        "relevanceScore": 54.98,
         "tags": [
-          "Exclusive"
+          "Web",
+          "Cloud",
+          "Launch"
         ]
-      },
+      }
+    ],
+    "business": [
       {
-        "title": "Watch: What we know about attack on Pakistan mine",
-        "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "pubDate": "2026-12-05T22:59:01.000Z",
-        "relevanceScore": 31.72,
+        "title": "How Warren Buffett's fortune quietly fueled global family planning efforts",
+        "link": "https://www.npr.org/2026/12/05/nx-s1-6062432/how-warren-buffetts-fortune-quietly-fueled-global-family-planning-efforts",
+        "source": "NPR Business",
+        "pubDate": "2026-12-05T12:39:55.000Z",
+        "relevanceScore": 53.14,
         "tags": []
       },
       {
-        "title": "After the Burnham bounce, is this week the government's first wobble?",
-        "link": "https://www.bbc.co.uk/news/articles/ckjwj1ew53x0o?at_medium=RSS&at_campaign=rss",
-        "source": "BBC News",
-        "pubDate": "2026-12-05T13:30:12.000Z",
-        "relevanceScore": 29.82,
+        "title": "How confidence hurts you (in sports betting)",
+        "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+        "source": "NPR Business",
+        "pubDate": "2026-12-04T12:00:00.000Z",
+        "relevanceScore": 39.21,
         "tags": [
-          "Exclusive"
+          "Science",
+          "Report"
         ]
+      },
+      {
+        "title": "Southern California's famed Roscoe's House of Chicken and Waffles suspends operations",
+        "link": "https://abcnews.com/Business/wireStory/southern-californias-famed-roscoes-house-chicken-waffles-suspends-138698872",
+        "source": "ABC News Business",
+        "pubDate": "2026-12-06T06:20:23.000Z",
+        "relevanceScore": 36.18,
+        "tags": []
+      },
+      {
+        "title": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+        "link": "https://abcnews.com/Business/wireStory/iran-war-us-remains-volatile-leaders-doha-forum-138688758",
+        "source": "ABC News Business",
+        "pubDate": "2026-12-05T16:15:03.000Z",
+        "relevanceScore": 32.86,
+        "tags": []
+      },
+      {
+        "title": "Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms",
+        "link": "https://abcnews.com/Business/wireStory/democrats-new-leverage-restrict-trumps-war-iran-government-138687546",
+        "source": "ABC News Business",
+        "pubDate": "2026-12-05T16:15:09.000Z",
+        "relevanceScore": 21.86,
+        "tags": []
+      }
+    ],
+    "entertainment": [
+      {
+        "title": "Idea to add BBC fee to streaming subscriptions is unfair, says Badenoch",
+        "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "pubDate": "2026-12-06T07:24:48.000Z",
+        "relevanceScore": 42.39,
+        "tags": [
+          "Tutorial"
+        ]
+      }
+    ],
+    "gaming": [
+      {
+        "title": "Chaos and confusion at the Man United game that almost didn't happen",
+        "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+        "source": "BBC News",
+        "pubDate": "2026-12-05T22:58:35.000Z",
+        "relevanceScore": 40.71,
+        "tags": []
+      },
+      {
+        "title": "Fortnite launches its ‘next era’ with a new way to play",
+        "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
+        "source": "The Verge",
+        "pubDate": "2026-12-05T20:33:04.000Z",
+        "relevanceScore": 35.22,
+        "tags": []
+      },
+      {
+        "title": "Hits, misses and hidden gems - the games that made 2026",
+        "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+        "source": "BBC Technology",
+        "pubDate": "2026-12-06T00:37:46.000Z",
+        "relevanceScore": 24.54,
+        "tags": []
       }
     ],
     "mobile": [
       {
-        "title": "How to resize and annotate an image on Mac Preview",
-        "link": "https://www.engadget.com/2332637/resize-and-annotate-image-on-mac-preview/",
+        "title": "How to rename a Bluetooth device on your iPhone, iPad and Mac",
+        "link": "https://www.engadget.com/2333440/how-to-rename-bluetooth-device-on-iphone-ipad-mac/",
         "source": "Engadget",
-        "pubDate": "2026-12-05T23:45:00.000Z",
-        "relevanceScore": 66.37,
+        "pubDate": "2026-12-06T01:30:00.000Z",
+        "relevanceScore": 22.71,
         "tags": [
+          "Tech",
           "Mobile",
           "Tutorial"
         ]
       },
       {
-        "title": "Clear cache vs. clear storage on Android: What's the difference?",
-        "link": "https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/",
+        "title": "5 Android phones that outlast the iPhone 18 Pro on battery life",
+        "link": "https://www.engadget.com/2332127/androids-with-better-battery-life-than-iphone-18-pro/",
         "source": "Engadget",
-        "pubDate": "2026-12-05T23:30:00.000Z",
-        "relevanceScore": 23.82,
+        "pubDate": "2026-12-06T00:30:00.000Z",
+        "relevanceScore": 22.51,
         "tags": [
           "Mobile"
-        ]
-      }
-    ],
-    "social": [
-      {
-        "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-        "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-        "source": "Ars Technica",
-        "pubDate": "2026-12-04T22:14:15.000Z",
-        "relevanceScore": 45.77,
-        "tags": [
-          "Social"
-        ]
-      },
-      {
-        "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-        "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-        "source": "Ars Technica",
-        "pubDate": "2026-12-05T12:00:40.000Z",
-        "relevanceScore": 23.53,
-        "tags": [
-          "Social"
         ]
       }
     ]
   },
   "stats": {
     "totalSources": 11,
-    "totalCategories": 11,
-    "avgRelevanceScore": 596.4318918918918,
+    "totalCategories": 13,
+    "avgRelevanceScore": 493.1523684210525,
     "topCategories": [
       {
         "category": "ai-ml",
-        "count": 10
+        "count": 8
       },
       {
         "category": "business",
@@ -887,7 +914,7 @@
         "count": 4
       },
       {
-        "category": "cybersecurity",
+        "category": "general",
         "count": 3
       }
     ]
