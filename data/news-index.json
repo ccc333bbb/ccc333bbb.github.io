@@ -1,7 +1,66 @@
 {
-  "lastUpdated": "2026-12-21T19:20:47.693Z",
+  "lastUpdated": "2026-12-22T01:41:59.043Z",
   "totalDays": 30,
   "index": [
+    {
+      "date": "2026-12-22",
+      "file": "2026-12-22.json",
+      "totalArticles": 40,
+      "lastUpdated": "2026-12-22T01:41:59.027Z",
+      "sources": [
+        "Stack Overflow Blog",
+        "GitHub Blog",
+        "The Verge",
+        "MIT Technology Review",
+        "Dev.to",
+        "BBC Technology",
+        "Engadget",
+        "Wired",
+        "NPR Business",
+        "Ars Technica",
+        "BBC News",
+        "ABC News Business"
+      ],
+      "categories": [
+        "development",
+        "tech",
+        "science",
+        "business",
+        "general"
+      ],
+      "topArticles": [
+        {
+          "title": "So Your Agent Is Testing Its Own Assumptions",
+          "source": "Stack Overflow Blog",
+          "link": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+          "relevanceScore": 2366.7991630555557
+        },
+        {
+          "title": "These are the Copilot skills GitHub employees use every day",
+          "source": "GitHub Blog",
+          "link": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+          "relevanceScore": 2265.1501352777777
+        },
+        {
+          "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+          "relevanceScore": 2252.0029130555554
+        },
+        {
+          "title": "Why biologists sense an AI reckoning ahead",
+          "source": "MIT Technology Review",
+          "link": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+          "relevanceScore": 1904.872496388889
+        },
+        {
+          "title": "I built a site that animates how LLMs work",
+          "source": "Dev.to",
+          "link": "https://dev.to/mmvergara/i-built-a-site-that-animates-how-llms-work-3ij",
+          "relevanceScore": 1887.9952741666666
+        }
+      ]
+    },
     {
       "date": "2026-12-21",
       "file": "2026-12-21.json",
@@ -33,31 +92,31 @@
           "title": "Claude API model mismatch — fallback or proxy substitution?",
           "source": "Dev.to",
           "link": "https://dev.to/folkbench/claude-api-model-mismatch-fallback-or-proxy-substitution-391g",
-          "relevanceScore": 1504.9258776388888
+          "relevanceScore": 1384.97
         },
         {
           "title": "Struggling Americans turn to 'buy now, pay later' loans for groceries",
           "source": "NPR Business",
           "link": "https://www.npr.org/2026/12/21/nx-s1-6085148/buy-now-pay-later-loans-groceries",
-          "relevanceScore": 1282.326711111111
+          "relevanceScore": 1276.13
         },
         {
           "title": "Listen: Andrew heard in background of 'hostile threat' 999 call",
           "source": "BBC News",
           "link": "https://www.bbc.co.uk/news/videos/cv0ll8r2wexpo?at_medium=RSS&at_campaign=rss",
-          "relevanceScore": 1242.2853222222222
+          "relevanceScore": 1260.71
         },
         {
           "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
           "source": "Stack Overflow Blog",
           "link": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
-          "relevanceScore": 1239.3893498611112
+          "relevanceScore": 1250.86
         },
         {
           "title": "Background Worker Queue Purge for Expired Shipment Records and Durable Application Effects",
           "source": "Dev.to",
           "link": "https://dev.to/peregrineshaw9645/background-worker-queue-purge-for-expired-shipment-records-and-durable-application-effects-k4i",
-          "relevanceScore": 1238.9262943055555
+          "relevanceScore": 1251.97
         }
       ]
     },
@@ -1679,61 +1738,6 @@
           "source": "Ars Technica",
           "link": "https://arstechnica.com/ai/2026/11/jensen-huang-reinstated-as-nvidia-ceo-board-chair/",
           "relevanceScore": 1814.19
-        }
-      ]
-    },
-    {
-      "date": "2026-11-22",
-      "file": "2026-11-22.json",
-      "totalArticles": 30,
-      "lastUpdated": "2026-11-22T23:57:25.289Z",
-      "sources": [
-        "Dev.to",
-        "Ars Technica",
-        "The Verge",
-        "Wired",
-        "ABC News Business",
-        "Engadget",
-        "BBC News",
-        "BBC Technology",
-        "NPR Business"
-      ],
-      "categories": [
-        "development",
-        "tech",
-        "business",
-        "general"
-      ],
-      "topArticles": [
-        {
-          "title": "Node.js Postgres Cleanup Jobs: When Scheduling Should Hand Work to a Queue",
-          "source": "Dev.to",
-          "link": "https://dev.to/remielbarrett8283/nodejs-postgres-cleanup-jobs-when-scheduling-should-hand-work-to-a-queue-2n0p",
-          "relevanceScore": 1355.48
-        },
-        {
-          "title": "“Race realism” isn’t realistic—and it isn’t good science",
-          "source": "Ars Technica",
-          "link": "https://arstechnica.com/science/2026/11/race-realism-isnt-realistic-and-it-isnt-good-science/",
-          "relevanceScore": 550.81
-        },
-        {
-          "title": "Your Agent Forgot the Order Number: Compacting Context Without Losing Facts (Pure Python)",
-          "source": "Dev.to",
-          "link": "https://dev.to/yuya_ai_lab/your-agent-forgot-the-order-number-compacting-context-without-losing-facts-pure-python-53lb",
-          "relevanceScore": 440.47
-        },
-        {
-          "title": "We haven’t seen the last of the major tech outages",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/tech/1039851/major-tech-outages",
-          "relevanceScore": 471.77
-        },
-        {
-          "title": "Delta flights in and out of Atlanta delayed due to system outage",
-          "source": "The Verge",
-          "link": "https://www.theverge.com/transportation/1039779/delta-flights-delayed-system-outage",
-          "relevanceScore": 409.26
         }
       ]
     }
