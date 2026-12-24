@@ -1,7 +1,66 @@
 {
-  "lastUpdated": "2026-12-23T20:40:33.983Z",
+  "lastUpdated": "2026-12-24T00:48:34.217Z",
   "totalDays": 30,
   "index": [
+    {
+      "date": "2026-12-24",
+      "file": "2026-12-24.json",
+      "totalArticles": 41,
+      "lastUpdated": "2026-12-24T00:48:34.208Z",
+      "sources": [
+        "Stack Overflow Blog",
+        "The Verge",
+        "Wired",
+        "NPR Business",
+        "BBC News",
+        "BBC Technology",
+        "ABC News Business",
+        "Engadget",
+        "GitHub Blog",
+        "Ars Technica",
+        "Dev.to",
+        "MIT Technology Review"
+      ],
+      "categories": [
+        "development",
+        "tech",
+        "business",
+        "general",
+        "science"
+      ],
+      "topArticles": [
+        {
+          "title": "Can physics fix your LLM's hallucinations?",
+          "source": "Stack Overflow Blog",
+          "link": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+          "relevanceScore": 841
+        },
+        {
+          "title": "Coding agents are giving everyone decision fatigue",
+          "source": "Stack Overflow Blog",
+          "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
+          "relevanceScore": 811
+        },
+        {
+          "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
+          "source": "The Verge",
+          "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
+          "relevanceScore": 696.98622125
+        },
+        {
+          "title": "Mind the gap: Closing the AI trust gap for developers",
+          "source": "Stack Overflow Blog",
+          "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
+          "relevanceScore": 653.0899711111111
+        },
+        {
+          "title": "Craighill’s Swingtop Lighter Is Pure Mechanical Joy",
+          "source": "Wired",
+          "link": "https://www.wired.com/story/craighill-swingtop-lighter-is-pure-mechanical-joy/",
+          "relevanceScore": 535
+        }
+      ]
+    },
     {
       "date": "2026-12-23",
       "file": "2026-12-23.json",
@@ -33,31 +92,31 @@
           "title": "Mind the gap: Closing the AI trust gap for developers",
           "source": "Stack Overflow Blog",
           "link": "https://stackoverflow.blog/2026/12/23/closing-the-developer-ai-trust-gap/",
-          "relevanceScore": 797.1566708333334
+          "relevanceScore": 775.26
         },
         {
           "title": "Coding agents are giving everyone decision fatigue",
           "source": "Stack Overflow Blog",
           "link": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
-          "relevanceScore": 514
+          "relevanceScore": 456.61
         },
         {
           "title": "7 iOS apps in 15 weeks: what App Review taught a tiny studio",
           "source": "Dev.to",
           "link": "https://dev.to/simple_products/7-ios-apps-in-15-weeks-what-app-review-taught-a-tiny-studio-3abm",
-          "relevanceScore": 491.9726430555556
+          "relevanceScore": 494.99
         },
         {
           "title": "Samsung’s new stove will watch your pot so it doesn’t boil over",
           "source": "The Verge",
           "link": "https://www.theverge.com/tech/1062091/samsung-induction-cooktop-ces-boiling-alert-sensor-vibration",
-          "relevanceScore": 485.05292097222224
+          "relevanceScore": 498.22
         },
         {
           "title": "Tenant Custom Domains in Node.js: Ownership Checks and DNS Deliverability Evidence",
           "source": "Dev.to",
           "link": "https://dev.to/yannicksterling6563/tenant-custom-domains-in-nodejs-ownership-checks-and-dns-deliverability-evidence-33ap",
-          "relevanceScore": 447.9755597222222
+          "relevanceScore": 403.99
         }
       ]
     },
@@ -1681,65 +1740,6 @@
           "source": "The Verge",
           "link": "https://www.theverge.com/gadgets/1042162/nothing-ear-note-ai-earbuds-reveal",
           "relevanceScore": 522.99
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "file": "2026-11-24.json",
-      "totalArticles": 41,
-      "lastUpdated": "2026-11-24T23:28:14.154Z",
-      "sources": [
-        "Dev.to",
-        "ABC News Business",
-        "The Verge",
-        "Engadget",
-        "MIT Technology Review",
-        "GitHub Blog",
-        "Wired",
-        "Ars Technica",
-        "BBC News",
-        "NPR Business",
-        "BBC Technology",
-        "Stack Overflow Blog"
-      ],
-      "categories": [
-        "development",
-        "business",
-        "tech",
-        "science",
-        "general"
-      ],
-      "topArticles": [
-        {
-          "title": "I built a local-first CLI proxy to track LLM tokens, latency, and USD cost across providers",
-          "source": "Dev.to",
-          "link": "https://dev.to/mostafa_orazani/i-built-a-local-first-cli-proxy-to-track-llm-tokens-latency-and-usd-cost-across-providers-g47",
-          "relevanceScore": 715.96
-        },
-        {
-          "title": "Rewarding the Computation, Not the Transcript: A Practical Look at Attention Process Reward Models",
-          "source": "Dev.to",
-          "link": "https://dev.to/siddharthsbhadauria/rewarding-the-computation-not-the-transcript-a-practical-look-at-attention-process-reward-models-1ial",
-          "relevanceScore": 677.47
-        },
-        {
-          "title": "Utah asks to drop charges against Kalshi, founders after Kalshi halts trading there",
-          "source": "ABC News Business",
-          "link": "https://abcnews.com/Business/wireStory/utah-asks-drop-charges-kalshi-founders-after-kalshi-138416910",
-          "relevanceScore": 677.89
-        },
-        {
-          "title": "Federal agency boosts size of most single-family loans the government can guarantee to $855,400",
-          "source": "ABC News Business",
-          "link": "https://abcnews.com/Business/wireStory/federal-agency-boosts-size-single-family-loans-government-138417615",
-          "relevanceScore": 532.37
-        },
-        {
-          "title": "How to log WooCommerce orders to Google Sheets without double counting (Make.com)",
-          "source": "Dev.to",
-          "link": "https://dev.to/nasrun_nasution/how-to-log-woocommerce-orders-to-google-sheets-without-double-counting-makecom-57kj",
-          "relevanceScore": 498.97
         }
       ]
     }
