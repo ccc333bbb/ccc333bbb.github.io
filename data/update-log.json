@@ -1,6 +1,26 @@
 {
   "updates": [
     {
+      "timestamp": "2026-12-25T13:24:54.250Z",
+      "type": "health_check",
+      "status": "unhealthy",
+      "score": 46,
+      "details": {
+        "ftdd": {
+          "healthy": 12,
+          "warning": 0,
+          "unhealthy": 0,
+          "discontinued": 1,
+          "total": 13
+        },
+        "mcp": {
+          "active": 0,
+          "inactive": 8,
+          "total": 8
+        }
+      }
+    },
+    {
       "timestamp": "2026-12-25T06:40:31.050Z",
       "operation": "process-news",
       "details": {
@@ -1313,19 +1333,8 @@
         "categoriesCount": 11,
         "sourcesCount": 11
       }
-    },
-    {
-      "timestamp": "2026-11-28T18:19:46.697Z",
-      "operation": "process-news",
-      "details": {
-        "file": "2026-11-28.json",
-        "totalArticles": 37,
-        "avgRelevanceScore": 87.56189189189188,
-        "categoriesCount": 14,
-        "sourcesCount": 11
-      }
     }
   ],
-  "lastUpdate": "2026-12-24T13:33:48.212Z",
+  "lastUpdate": "2026-12-25T13:24:54.250Z",
   "lastUpdated": "2026-12-25T06:40:31.050Z"
 }
