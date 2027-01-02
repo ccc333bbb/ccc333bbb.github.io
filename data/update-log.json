@@ -1,6 +1,17 @@
 {
   "updates": [
     {
+      "timestamp": "2027-01-02T16:59:03.900Z",
+      "operation": "process-news",
+      "details": {
+        "file": "2027-01-02.json",
+        "totalArticles": 33,
+        "avgRelevanceScore": 396.4590909090907,
+        "categoriesCount": 10,
+        "sourcesCount": 10
+      }
+    },
+    {
       "timestamp": "2027-01-02T13:20:14.196Z",
       "type": "health_check",
       "status": "unhealthy",
@@ -1286,19 +1297,8 @@
         "categoriesCount": 14,
         "sourcesCount": 12
       }
-    },
-    {
-      "timestamp": "2026-12-12T03:24:35.909Z",
-      "operation": "process-news",
-      "details": {
-        "file": "2026-12-12.json",
-        "totalArticles": 41,
-        "avgRelevanceScore": 201.7656097560975,
-        "categoriesCount": 11,
-        "sourcesCount": 12
-      }
     }
   ],
   "lastUpdate": "2027-01-02T13:20:14.196Z",
-  "lastUpdated": "2027-01-02T10:15:56.494Z"
+  "lastUpdated": "2027-01-02T16:59:03.900Z"
 }
